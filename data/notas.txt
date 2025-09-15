@@ -1,0 +1,26 @@
+{
+  "nota": "mi primera nota"
+}\n{
+   "ootra nota"
+}\n{
+   "aver"
+}\n{
+   "esto es otro"
+   "y otro"
+}\n{
+   "prueba para conteo"
+}\n{
+"y ahora?"
+}\n{
+"nota con base de datos"
+}\n{
+"otra nota con base de datos"
+}\n{
+" datos"
+}\n{
+" porfis"
+}\n{
+" aver otra"
+}\n{
+" ya no aguanto mas "
+}\n
